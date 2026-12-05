@@ -24,3 +24,5 @@ COMP.4600/5300 AI Agents with Claude Code. Starter code for the Week 11 drill. T
 | GET | /stats | Counts by status, completion rate, overdue count |
 | POST | /admin/reset?token=<admin token> | Delete every task (admin only) |
 | GET | /attachments/<filename> | Download an attached file |
+| GET | /reports/overdue?today=<YYYY-MM-DD> | Overdue tasks, oldest first, with days_overdue |
+| GET | /export/tasks.csv | Download all tasks as CSV |

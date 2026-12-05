@@ -24,6 +24,8 @@ def create_app(config=None):
 
     from app.routes.admin import bp as admin_bp
     from app.routes.attachments import bp as attachments_bp
+    from app.routes.export import bp as export_bp
+    from app.routes.reports import bp as reports_bp
     from app.routes.stats import bp as stats_bp
     from app.routes.tasks import bp as tasks_bp
 
@@ -31,6 +33,8 @@ def create_app(config=None):
     app.register_blueprint(stats_bp)
     app.register_blueprint(admin_bp)
     app.register_blueprint(attachments_bp)
+    app.register_blueprint(reports_bp)
+    app.register_blueprint(export_bp)
     register_error_handlers(app)
 
     with app.app_context():
