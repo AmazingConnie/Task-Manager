@@ -3,22 +3,13 @@
 The app comes from the shared conftest fixtures, which build it with ``create_app()``.
 This file registers no blueprint itself, so every test fails until the orchestrator
 registers ``calendar_report`` and ``ical_export`` in ``app/__init__.py``.
-
-The module is marked ``xfail(strict=True)`` until then. Remove the mark at merge time
-(docs/PLAN.md step 6); with ``strict=True`` an unexpected pass is reported as a failure.
 """
 
 import re
 from datetime import date
 
-import pytest
-
 from app.extensions import db
 from app.models import Task, TaskStatus
-
-pytestmark = pytest.mark.xfail(
-    strict=True, reason="calendar_report and ical_export are registered at merge time"
-)
 
 
 def _create(client, title, due_date=None):

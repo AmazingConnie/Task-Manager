@@ -26,3 +26,5 @@ COMP.4600/5300 AI Agents with Claude Code. Starter code for the Week 11 drill. T
 | GET | /attachments/<filename> | Download an attached file |
 | GET | /reports/overdue?today=<YYYY-MM-DD> | Overdue tasks, oldest first, with days_overdue |
 | GET | /export/tasks.csv | Download all tasks as CSV |
+| GET | /reports/calendar?month=<YYYY-MM> | Tasks due in that month, grouped by due date |
+| GET | /export/tasks.ics | Download tasks with a due date as an iCalendar file |
