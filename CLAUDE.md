@@ -29,6 +29,12 @@ A small Flask + SQLAlchemy JSON API for to-do tasks. Used for the Week 11 drill.
 - Every new service function gets tests in `tests/` in the same commit.
 - Docstrings on every public function.
 
+## Parallel work
+
+- Worktrees live next to the repo, not inside it (for example `../task-manager-wk11-<branch>`).
+- Builders edit only the files listed in their brief under `docs/briefs/`.
+- The orchestrator owns `app/__init__.py`, `README.md` and `tests/conftest.py`. Builders never edit them.
+
 ## Do not touch
 
 - When asked to implement code so that tests pass, do not modify any file in `tests/`.
